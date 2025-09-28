@@ -1,0 +1,10 @@
+# Core
+python-dotenv>=1.0.1
+playwright>=1.46.0
+
+# PPT 텍스트 검색(내보내기 없이 텍스트만) — 의존성(Pillow, lxml)은 자동 설치됨
+python-pptx>=0.6.23
+
+# Windows 전용: PowerPoint COM 자동화(슬라이드 PNG export 용)
+pywin32>=306; platform_system == "Windows"
+comtypes>=1.2.0; platform_system == "Windows"

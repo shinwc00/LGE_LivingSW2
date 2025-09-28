@@ -1,0 +1,10 @@
+pip install -r requirements.txt
+요구사항 설치
+
+python -m playwright install
+playwright 관련 설치 재지정, 업데이트 개념
+
+*= → 포함(contain)
+^= → 시작(start with)
+$= → 끝(end with)
+SEL_URL_LIST = 'tr.ub-content.us-post a[href^="/board/view"]'
